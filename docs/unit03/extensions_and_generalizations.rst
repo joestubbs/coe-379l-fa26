@@ -17,7 +17,11 @@ the technique in a hypothetical tool-calling application that must adhere to som
 
 By the end of this module, students should be able to: 
 
-
+* Understand the basic challenges that state changes present to verification and how the verified checker pattern 
+  alone is not sufficient. 
+* Understand the basic pattern for formally verifying safe state transitions using a verified Lean program and 
+  transactions.
+* Apply the pattern to an agentic tool calling application with a fixed compute budget.  
 
 Motivation: Safe State Transitions
 ----------------------------------
