@@ -12,3 +12,4 @@ to propose an action or answer, and a formal methods component will validate cer
 
    intro_neurosymbolic
    verified_tool_calling
+   extensions_and_generalizations
