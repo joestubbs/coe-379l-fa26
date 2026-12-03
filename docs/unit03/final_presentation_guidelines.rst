@@ -35,15 +35,42 @@ you understand the system you have built though.
 
 Some Example Questions 
 ^^^^^^^^^^^^^^^^^^^^^^
+As mentioned above, we will attempt to ask questions that connect concepts from the course to your project. 
+The questions below do not relate to any specific project, but hopefully they are suggestive of the types of 
+connections we will attempt to make. 
 
 AI Models, Transformers and LLMs 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+* What task does LLM perform in your project, and why do you choose an LLM for it?
+* How does your project leverage the "OpenAI compatible" specification? What software engineering value, in terms of 
+  decoupling, modularity, etc. does it provide?
+* Describe an approach to writing tests that exercise one or more functions in your application that leverage LLMs. 
+  Is your approach deterministic? 
+* What kinds of information associated with your application are out of the training distribution for any LLM?
 
 RAG and Agentic Applications 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+* Walk us through your project's RAG implementation starting from user's query to the final answer. 
+* What guarantees can you provide using structured JSON? What about Pydantic? Provide examples from your project. 
+* Describe the basic architecture of the bounded agentic loop. 
+* Provide an example of a tools in your application and describe the design and implementation you chose for it. 
+
+
 Lean 
 ~~~~~
+* What is the Curry-Howard correspondence? How are you leveraging it in your project? 
+* What makes Lean a good tool for formal verification? Provide a concrete example from your project.
+* Explain some of the different ways your project makes use of the types `Prop` and `Bool`. 
+* In Lean, how would you define a product type? A sum type? Give some examples from your project. 
+* How do we model errors in a pure functional programming language? Again, give examples from your project. 
 
 Neurosymbolic Architectures 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+* Walk us through one request from start to finish. What components of the RAG and/or agentic proposals get 
+  verified? What formal guarantees are you able to establish?
+* Describe the specification, verification and executable Lean components of your architecture. 
+  Which of these components relate to Python components in the architecture? Describe how they are related.
+* Describe the mechanism you are using to allow Python and Lean to interact. What failures are possible and 
+  how do you handle them?   
+    
