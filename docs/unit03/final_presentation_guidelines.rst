@@ -18,6 +18,11 @@ Basic Mechanics of the Q&A Session
 * The instructors may ask the student some follow up questions to clarify their answer or check their understanding. 
   Again, only the original student may answer the follow up question. 
 
+* It is OK for you to try and answer the question even if you are not completely sure of the answer. Just state, 
+  "I am not sure, but I think the answer is...". This is preferred to not giving an answer at all. If some parts 
+  of your answer are correct and some are not correct, the instructors will follow up to see if they can guide you 
+  to the correct answer. 
+
 * Once a question has been answered, the instructors will ask a question to the next student and the process repeats. 
   Each student in group will have the opportunity to answer one or more questions. 
 
