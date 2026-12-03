@@ -9,6 +9,11 @@ of guidelines and recommendations for preparing for the session.
 Basic Mechanics of the Q&A Session 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+* You should commit your project assets (code, results, etc.) to your project git repository before the 
+  Q&A session. Your project assets **do not** need to be in final form, but you should commit what you have. 
+  We will reference sections of the assets (e.g., particular code blocks, data results) as part of 
+  the questions we ask. 
+
 * Your presentation must be **no more than 10 minutes**, and we will monitor the time and stop the presentation 
   at the 10 minute mark to ensure we have 20 minutes for the Q&A portion. 
 
